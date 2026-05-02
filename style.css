@@ -1,0 +1,141 @@
+body {
+    display: flex;
+    margin: 0;
+    height: 100vh;
+    background-color: #121212;
+    color: #fff;
+}
+
+nav {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 15%;
+    height: 100vh;
+    background-color: #161616;
+}
+
+nav .info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 30vh;
+}
+
+nav .info .money {
+    color: rgb(12, 241, 12);
+}
+
+nav .info .bought {
+    color: red;
+}
+
+nav .info h2,
+nav .info h3 {
+    margin: 0;
+}
+
+nav .info h2 {
+    margin-bottom: 10px;
+}
+
+nav .tabs {
+    display: flex;
+    flex-direction: column;
+    height: 60vh;
+}
+
+nav .tabs .tab {
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    gap: 10px;
+}
+
+nav .tabs .tab.selected {
+    background-color: #1e1e1e;
+}
+
+nav .settings-tab:hover,
+nav .tabs .tab:hover {
+    background-color: #1e1e1e;
+    cursor: pointer;
+}
+
+nav .settings-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 10vh;
+    padding-left: 30px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin-left: 15%;
+    width: 85%;
+    min-height: 100vh;
+}
+
+.element {
+    display: flex;
+    width: 100%;
+    height: 11vh;
+    border-bottom: 1px #343635 solid;
+}
+
+.element:hover {
+    background-color: #1b1b1b;
+    cursor: pointer;
+}
+
+.element .name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 15%;
+    padding-left: 50px;
+}
+.element .name h2,
+.element .name p {
+    margin: 0;
+}
+
+.element .price {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding-right: 50px;
+    width: 85%;
+    gap: 2px;
+}
+
+.element .price h3,
+.element .price p {
+    margin: 0;
+}
+
+.element .price .curr-perc {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+    width: 60px;
+    height: 20px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.element .price .negative {
+    background-color: #cf1a1a;
+}
+
+.element .price .positive {
+    background-color: #0abe0a;
+}
